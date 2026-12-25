@@ -7,6 +7,11 @@ test("greets by name, or everyone", () => {
   assert.equal(greet("  "), "Hello, everyone!");
 });
 
+test("goodbye takes a different ending", () => {
+  assert.equal(goodbye("Ada", "."), "Goodbye, Ada.");
+  assert.equal(goodbye("", "?"), "Goodbye, everyone?");
+});
+
 test("says goodbye by name, or to everyone", () => {
   assert.equal(goodbye("Ada"), "Goodbye, Ada!");
   assert.equal(goodbye(), "Goodbye, everyone!");
